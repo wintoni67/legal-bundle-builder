@@ -21,6 +21,7 @@ for(const key of new Set(names)) {
 }
 const assets={}, licences=[];
 function license(file,label) {licences.push(label+'\n\n'+read(file));}
+license(path.join(__dirname,'..','LICENSE'),'Folio • Original code and documentation');
 license(path.join(lib,'LICENSE.md'),'pdf-lib 1.17.1');
 license(path.join(__dirname,'vendor-notices.txt'),'pdf-lib dependencies');
 licences.push('PDF.js worker bundle modified for local operation. The build substitutes self.location.href for import.meta.url and removes the module export to run as a classic worker.');

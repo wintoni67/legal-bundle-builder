@@ -182,4 +182,4 @@ node src/qa/review-regression.cjs "path/to/Folio 1.1.html" --reproduce
 node src/qa/legal-citations.cjs --reproduce "path/to/Folio 1.1.html"
 ```
 
-See [test results](TEST-RESULTS.md) for observed outcomes. The [licensing notes](LICENSING.md) identify the historical 1.1.2 review. Third-party notices remain unchanged. There has been no new legal review. No licence has been assigned to the original project. OpenAI Codex assisted with design, implementation, the fictional documents, testing and documentation.
+See [test results](TEST-RESULTS.md) for observed outcomes. Folio’s original code and documentation use the [MIT License](LICENSE). The [licensing notes](LICENSING.md) describe the third-party components and the scope of the earlier dependency review. The standalone HTML includes the MIT text and third-party notices under **Help → Software notices**. OpenAI Codex assisted with design, implementation, the fictional documents, testing and documentation.

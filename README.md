@@ -41,4 +41,6 @@ Check exported pages against the originals. Some PDFs are flattened during expor
 
 [User guide and build instructions](GUIDE.md) · [Test results and limits](TEST-RESULTS.md) · [Third-party licences](LICENSING.md)
 
-No open-source licence has been selected for Folio’s own code.
+## Licence
+
+Folio’s original code and accompanying documentation are available under the [MIT License](LICENSE). Third-party components retain their [own licences and notices](LICENSING.md). In the standalone app, choose **Help → Software notices** to read the full texts offline.

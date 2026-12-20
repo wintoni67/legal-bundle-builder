@@ -1,14 +1,16 @@
 # Folio 1.2.2 · Licensing notes
 
-Folio 1.2.2 has no project-wide open-source licence. Third-party components retain their own terms. The notices are available offline in **Help → Software notices**.
+Folio’s original code and accompanying documentation are licensed under the [MIT License](LICENSE). Copyright (c) 2026 Dmytro Kotenko.
+
+Third-party components retain their own terms. The standalone HTML includes the Folio licence and third-party notices under **Help → Software notices**. Keep these notices with redistributed copies. The licence covers the software and does not grant rights to documents that users import.
 
 ## Scope
 
-This inventory describes the dependency review carried out for 1.1.2. The dependency versions and embedded notices are unchanged in 1.2.2. The npm package is marked private.
+This inventory describes the dependency review carried out for 1.1.2. The dependency versions and upstream licence texts are unchanged in 1.2.2. The npm package is marked private to prevent accidental publication to the npm registry.
 
 ## What the HTML contains
 
-The full third-party notices are accessible offline from **Help → Software notices**. The builder collects upstream files from the installed packages and additional attributions from `src/vendor-notices.txt`. The inventory below covers the shipped browser application.
+The full third-party notices are accessible offline from **Help → Software notices**. The builder embeds the top-level LICENSE file, then collects upstream files from the installed packages and additional attributions from `src/vendor-notices.txt`. The inventory below covers the shipped browser application.
 
 | Component | Notices and handling |
 | --- | --- |

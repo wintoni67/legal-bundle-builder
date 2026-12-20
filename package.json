@@ -2,6 +2,7 @@
   "name": "folio-legal-bundles",
   "private": true,
   "version": "1.2.2",
+  "license": "MIT",
   "description": "Local PDF and image evidence bundle builder and validator",
   "scripts": {
     "build": "node src/build.cjs",

@@ -1,4 +1,4 @@
-Third-party software included through pdf-lib 1.17.1. The notices below apply to the named components. No project licence for Folio has been selected.
+Third-party software included through pdf-lib 1.17.1. The notices below apply to the named components.
 
 ----------
 

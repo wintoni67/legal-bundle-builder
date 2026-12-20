@@ -17,11 +17,15 @@ This build adds local Excel downloads for the evidence index and the separate re
 
 ## Portfolio package checks
 
-The packaged application matches the 1.2.2 HTML byte for byte. The local verification used the available dependency files, including the pdf-lib distribution recovered from the existing release. This was not a fresh registry installation.
+Before the MIT release, the portfolio package matched the original 1.2.2 HTML byte for byte. The MIT build changes only the embedded software notices in that HTML. The local verification used the available dependency files, including the pdf-lib distribution recovered from the existing release. This was not a fresh registry installation.
 
 - **npm run test:quick** verified the build, restored the synthetic test data and passed the validation, release, maintenance, Excel and PDF smoke checks.
 - **python src/qa/check-sample.py** reconciled the seven original files with the eleven-page sample, checked the table of contents, bookmarks and return links, and verified the two open review items. The sample was exported with the release modules in Node using the fictional saved case.
 - These checks do not exercise the browser interface.
+
+## MIT release checks
+
+The MIT build of Folio 1.2.2 has SHA-256 `a75c248a38a7eb2175389d71a2cc542da1ea8caef2d677df37ade90de9074992`. Comparing the two HTML files confirmed that only the software notices changed. The application code, embedded demo and third-party licence texts are unchanged. The build check, quick tests and sample reconciliation passed again. These checks did not include a fresh Chrome or Edge run.
 
 ## Outstanding desktop checks
 
