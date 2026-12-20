@@ -1,6 +1,10 @@
 # Folio · Legal Bundle Builder & Validator
 
-Folio helps a reviewer turn PDFs and images into a numbered bundle. When a document moves, the contents page, bookmarks and evidence index update together. The reviewer decides what to keep and which questions remain open.
+**[Open the live demo](https://wintoni67.github.io/legal-bundle-builder/)** · No sign-in needed · Best on desktop
+
+Folio turns PDFs and images into a numbered bundle. Reordering a document updates the contents, bookmarks and evidence index together. A separate review report keeps follow-up notes out of the PDF.
+
+**Try it in a minute.** Open **Validation** in the fictional case. Select **E06 · Formal complaint** and go to its second page. Can you find the sales email labelled **E09** in the evidence index?
 
 [**View the sample PDF**](samples/Ellis_v_Northline_Fibre.pdf) · [Evidence index (Excel)](samples/Evidence_index.xlsx) · [Review report (Excel)](samples/Review_report.xlsx)
 
@@ -12,9 +16,9 @@ Alex Ellis was offered broadband at **£29 a month**. The March bill shows **£3
 
 Giving an unrelated document the ID E09 could clear a warning and mislead the reader. In this example the reviewer keeps the reference open and records a request for the email in the separate review report.
 
-## Try the case offline
+## Work through the case
 
-On GitHub, choose **Code → Download ZIP**. Extract the folder and open the top-level **index.html** in desktop Edge or Chrome. The fictional case loads automatically. No installation or account is needed to run Folio.
+Use the [online demo](https://wintoni67.github.io/legal-bundle-builder/) or choose **Code → Download ZIP** on GitHub. To work offline, extract the ZIP and open the top-level **index.html** in desktop Edge or Chrome. The fictional case loads automatically.
 
 Open **Validation**. The starting case has eight entries, twelve pages and four findings.
 
@@ -31,7 +35,7 @@ Choose **Export bundle**. The example now has **seven documents, eleven pages an
 
 I’m Dmytro Kotenko, a law graduate interested in legal operations. I practised organising documents, recording review decisions and checking the exported files. I reported a scrolling problem in the preview and noticed that Excel put each CSV row in a single cell on my computer. I then tested the new Excel export and confirmed that the fields opened in separate columns.
 
-I used OpenAI Codex for implementation, test automation and documentation. I also used other AI tools to review the code and demonstration. Folio processes documents locally without calling an AI service.
+I used OpenAI Codex for implementation, test automation and documentation. I also used other AI tools to review the code and demonstration. Folio processes documents locally in the browser. It does not send them to an AI service.
 
 ## Scope and privacy
 
