@@ -1,0 +1,16 @@
+# Keep the single-file application byte-identical on Windows and Unix.
+* text=auto eol=lf
+*.pdf binary
+*.xlsx binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.folio binary
+/index.html linguist-generated=true
+/src/demo.js linguist-generated=true
+# Retain exact bytes in historical fixtures and tests shipped with CRLF.
+/src/demo.js -text
+/src/qa/colour-browser.cjs -text
+/src/qa/colour.py -text
+/src/qa/export-smoke.cjs -text
+/src/qa/manifest.json -text
