@@ -1,0 +1,22 @@
+{
+  "name": "folio-legal-bundles",
+  "private": true,
+  "version": "1.2.2",
+  "description": "Local PDF and image evidence bundle builder and validator",
+  "scripts": {
+    "build": "node src/build.cjs",
+    "check:build": "node src/build.cjs --check",
+    "test": "node src/qa/run-all.cjs",
+    "fixtures": "node src/qa/fixtures.cjs",
+    "test:quick": "npm run check:build && npm run fixtures && node src/qa/validation-unit.cjs && node src/qa/release-unit.cjs && node src/qa/maintenance-unit.cjs && node src/qa/xlsx-unit.cjs && node src/qa/export-smoke.cjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "5.6.205",
+    "lucide": "1.8.0",
+    "playwright": "1.62.1"
+  }
+}

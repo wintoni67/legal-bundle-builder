@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' blob:; worker-src blob:; connect-src 'none'; img-src data: blob:; font-src data: blob:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Folio 1.2.2 · Legal bundle builder</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 38'%3E%3Crect width='38' height='38' rx='8' fill='%2311294c'/%3E%3Cpath d='M7 11 19 5v22L7 33Z' fill='%235594ed'/%3E%3Cpath d='M14 11 26 5v22l-12 6Z' fill='%239cc6ff'/%3E%3Cpath d='M21 11 33 5v22l-12 6Z' fill='white'/%3E%3C/svg%3E">
+<style>/* STYLE */</style>
+</head>
+<body spellcheck="false">
+<header>
+ <div class="wrap flex">
+  <div class="logo"><svg width="34" height="36" viewBox="0 0 34 36" fill="none" aria-hidden="true"><path d="M1 9 16 2v25L1 34Z" fill="#498bfb"/><path d="M9 9 24 2v25L9 34Z" fill="#90bdff"/><path d="M17 9 32 2v25l-15 7Z" fill="white"/></svg>Folio</div>
+  <i class="separator"></i>
+  <button class="nav" data-do="bundles" aria-haspopup="true"><i data-icon="FolderOpen"></i>Bundles<i data-icon="ChevronDown" data-size="15"></i></button>
+  <div class="spacer"></div>
+  <button class="nav privacy" data-do="privacy" aria-label="Local only"><i data-icon="ShieldCheck"></i>Local only</button>
+  <i class="separator end"></i>
+  <span id="saveState" role="status" hidden></span>
+  <button class="nav" data-do="save" aria-label="Save project" title="Save a local project copy"><i data-icon="Save"></i><span>Save project</span></button>
+  <button class="nav" data-do="help" aria-label="Help"><i data-icon="CircleHelp"></i><span>Help</span></button>
+ </div>
+</header>
+<main class="wrap">
+ <section id="summary"></section>
+ <div id="workspace">
+  <section class="panel listing">
+    <div id="tabs" class="flex" role="group" aria-label="Bundle views"></div>
+    <div id="toolbar"></div>
+    <div id="list" role="region" aria-label="Bundle entries"></div>
+    <div id="listFoot" class="flex"></div>
+  </section>
+  <section class="panel preview" aria-label="Document preview">
+    <div id="previewHead" class="flex"></div>
+    <button id="reviewNotice" data-do="review" hidden></button>
+    <div id="paper" aria-label="Source preview" role="region" tabindex="0"></div>
+    <div id="viewer" class="flex"></div>
+  </section>
+ </div>
+</main>
+<div id="drop" hidden><div><i data-icon="Upload" data-size="34"></i>Drop documents to add them to this bundle</div></div>
+<div id="popover" hidden></div>
+<div id="toast" role="status" hidden></div>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+<dialog id="busy" aria-label="Progress"><div class="flex"><i data-icon="LoaderCircle" class="spin"></i><strong id="doing"></strong></div><progress></progress><div id="progressText" role="status"></div></dialog>
+<input id="picker" type="file" accept=".pdf,.png,.jpg,.jpeg,application/pdf,image/png,image/jpeg" multiple hidden>
+<input id="opener" type="file" accept=".folio" hidden>
+<noscript>This application needs JavaScript. Open the HTML file in a current desktop version of Chrome or Edge.</noscript>
+<!-- JS -->
+</body></html>

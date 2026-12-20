@@ -1,0 +1,2157 @@
+[
+  {
+    "filename": "01 Meter return.pdf",
+    "digest": "341d7e906dc0a0108cc98f1288c92b5b9db87069ad3b0718493d574ddf51725a",
+    "pages": [
+      {
+        "marker": "REC-01-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-01-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-01-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-01-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-01-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "02 Meter return.pdf",
+    "digest": "e20a7a8841a07598d72c0cba8af9cf86a6ba18e9f34875e9900ef06487486b23",
+    "pages": [
+      {
+        "marker": "REC-02-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-02-02",
+        "variant": "landscape",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          841.8897637795277,
+          595.2755905511812
+        ]
+      },
+      {
+        "marker": "REC-02-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-02-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-02-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "03 Meter return.pdf",
+    "digest": "0c1fa56a17dfdb5ad17faf880db11cf8ed94d6b8148b2ae1497c38e0992802ff",
+    "pages": [
+      {
+        "marker": "REC-03-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-03-02",
+        "variant": "rotate90",
+        "turn": 90,
+        "crop": [
+          0,
+          0,
+          841.8897637795277,
+          595.2755905511812
+        ]
+      },
+      {
+        "marker": "REC-03-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-03-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-03-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "04 Meter return.pdf",
+    "digest": "3eda9652a781ec5682baefca9d1ea52062eed5196caaee2dada9788e4ab533cb",
+    "pages": [
+      {
+        "marker": "REC-04-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-04-02",
+        "variant": "rotate180",
+        "turn": 180,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-04-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-04-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-04-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "05 Meter return.pdf",
+    "digest": "6d89aa22cc1729d10b5caa5006130c7361127704ac694e260b671e4298e13cc4",
+    "pages": [
+      {
+        "marker": "REC-05-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-05-02",
+        "variant": "rotate270",
+        "turn": 270,
+        "crop": [
+          0,
+          0,
+          841.8897637795277,
+          595.2755905511812
+        ]
+      },
+      {
+        "marker": "REC-05-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-05-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-05-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "06 Meter return.pdf",
+    "digest": "8ef82a2d8af3e26ca108ccbda742bd450caa80c79c5afe046c4712559c108aa0",
+    "pages": [
+      {
+        "marker": "REC-06-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-06-02",
+        "variant": "crop",
+        "turn": 0,
+        "crop": [
+          40,
+          54,
+          562.2755905511812,
+          772.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-06-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-06-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-06-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "07 Meter return.pdf",
+    "digest": "de371c8fe6b6a17370f50e79fadea04bb0e64e944cbbeca3a63aff62c12a4897",
+    "pages": [
+      {
+        "marker": "REC-07-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "",
+        "variant": "blank",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-07-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-07-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-07-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "08 Meter return.pdf",
+    "digest": "2f6c619388d22895c2c8f0b469a186e673ace12bf376c051f8ae94b22538812a",
+    "pages": [
+      {
+        "marker": "REC-08-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-08-02",
+        "variant": "letter",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          612.0,
+          792.0
+        ]
+      },
+      {
+        "marker": "REC-08-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-08-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-08-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "09 Meter return.pdf",
+    "digest": "2c744c67268353ef2d9d7450379ea4704f087f3c6e3c9fdaeaeee09404ef3212",
+    "pages": [
+      {
+        "marker": "REC-09-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-09-02",
+        "variant": "rotate-crop",
+        "turn": 90,
+        "crop": [
+          40,
+          54,
+          808.8897637795277,
+          526.2755905511812
+        ]
+      },
+      {
+        "marker": "REC-09-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-09-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-09-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "10 Meter return.pdf",
+    "digest": "15b8feedc0bb2b61ae84507f48e5404f055a9529f3f62883a3115a3979e9366a",
+    "pages": [
+      {
+        "marker": "REC-10-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-10-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-10-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-10-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-10-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "11 Meter return.pdf",
+    "digest": "f000aa06bd2c6921ea44f4ff82872d5d76df4a643ec950504d3f29530a2f7d02",
+    "pages": [
+      {
+        "marker": "REC-11-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-11-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-11-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-11-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-11-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "12 Meter return.pdf",
+    "digest": "8a2c1a79a0de0c51c37848fe7fe6cde9236ec01113acdd9709926865d8a7df8f",
+    "pages": [
+      {
+        "marker": "REC-12-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-12-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-12-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-12-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-12-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "13 Meter return.pdf",
+    "digest": "95e1f20b095f6a758f4935b0116d22effa9f6c3ce7d5bce93b914e5e65ea1396",
+    "pages": [
+      {
+        "marker": "REC-13-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-13-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-13-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-13-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-13-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "14 Meter return.pdf",
+    "digest": "43d0bd30fd720928d3ca5d16047003282d6e9c8ab64b12acec6479c0ac314319",
+    "pages": [
+      {
+        "marker": "REC-14-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-14-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-14-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-14-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-14-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "15 Meter return.pdf",
+    "digest": "b201892c0220c2bbcef1dfa6daf7a8058bb8e3001890301a7da6663254dc1080",
+    "pages": [
+      {
+        "marker": "REC-15-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-15-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-15-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-15-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-15-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "16 Meter return.pdf",
+    "digest": "984f6b2507d92cc64a32f6f8786a552e630ec83326564fb0605103b67eac67cc",
+    "pages": [
+      {
+        "marker": "REC-16-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-16-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-16-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-16-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-16-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "17 Meter return.pdf",
+    "digest": "5ea6878dadb73fdf84cde5e0dcdaa3dac03636052e2c4044f758105dbb1969e9",
+    "pages": [
+      {
+        "marker": "REC-17-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-17-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-17-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-17-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-17-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "18 Meter return.pdf",
+    "digest": "a3b4a5d0bf58d1836a77d57ccb9194441cc3473f7cb17eae3cbcff530402744e",
+    "pages": [
+      {
+        "marker": "REC-18-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-18-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-18-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-18-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-18-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "19 Meter return.pdf",
+    "digest": "ab2899381b70a8bf71dec522085959ae7b56a828c9fcbef7cc1db58fff854da8",
+    "pages": [
+      {
+        "marker": "REC-19-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-19-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-19-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-19-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-19-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "20 Meter return.pdf",
+    "digest": "7ee24966f60a77fac509dea42613feeae5663706a6fe81a6d41a40d093d08b79",
+    "pages": [
+      {
+        "marker": "REC-20-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-20-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-20-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-20-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-20-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "21 Meter return.pdf",
+    "digest": "ffc8faf13ed39046738e7520a85e10e676e5b705665e712b1df336b42c360913",
+    "pages": [
+      {
+        "marker": "REC-21-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-21-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-21-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-21-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-21-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "22 Meter return.pdf",
+    "digest": "1580bb8148688a4ee2bcbc694404fd9f1fb6d5388a84f3314425228331d29eef",
+    "pages": [
+      {
+        "marker": "REC-22-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-22-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-22-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-22-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-22-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "23 Meter return.pdf",
+    "digest": "d03e220f50f81bb28e853accc4b4bbf3706a0c69474de226125974059e2c9d2e",
+    "pages": [
+      {
+        "marker": "REC-23-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-23-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-23-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-23-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-23-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "24 Meter return.pdf",
+    "digest": "b27e9efbe1bb18ec2b4653e399201946de2b76a5f2ee4177727b49d6a9b2d363",
+    "pages": [
+      {
+        "marker": "REC-24-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-24-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-24-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-24-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-24-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "25 Meter return.pdf",
+    "digest": "08face9bab77fb7c0b3c1c49a27993d36d73d9cc90a6502c484c45f5a6fbb459",
+    "pages": [
+      {
+        "marker": "REC-25-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-25-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-25-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-25-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-25-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "26 Meter return.pdf",
+    "digest": "d49235d3225b14935bf350988dfc36300734758f5c45fbc6dd0f6ba0b45b457b",
+    "pages": [
+      {
+        "marker": "REC-26-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-26-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-26-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-26-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-26-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "27 Meter return.pdf",
+    "digest": "9492750b754e096ef6d70bb2a3d848ad7f36435e44d1539c38576698f431c638",
+    "pages": [
+      {
+        "marker": "REC-27-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-27-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-27-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-27-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-27-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "28 Meter return.pdf",
+    "digest": "b3d98b0bc3968f776cfe28a9b38c969adb52e973113d87b665c48c14a81d194a",
+    "pages": [
+      {
+        "marker": "REC-28-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-28-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-28-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-28-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-28-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "29 Meter return.pdf",
+    "digest": "92e7e8cdd6a2181ed23a454010b1789e65efc3f7d48c0e6f20f878929d0ac2ba",
+    "pages": [
+      {
+        "marker": "REC-29-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-29-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-29-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-29-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-29-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "30 Meter return.pdf",
+    "digest": "1d9afb295b5b038b5d6ef45783aad541d711ff5bc12dac86309c616fe7e2e9ef",
+    "pages": [
+      {
+        "marker": "REC-30-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-30-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-30-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-30-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-30-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "31 Meter return.pdf",
+    "digest": "03ef892541c90094d410c4a6f28cf4ebd3a85ef0de30684b2958a48c230a92c4",
+    "pages": [
+      {
+        "marker": "REC-31-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-31-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-31-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-31-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-31-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "32 Meter return.pdf",
+    "digest": "eb6b797b8d46f10a7fa2baf0ab7c0fbdef7856301f15b339f307b5b5a3483de2",
+    "pages": [
+      {
+        "marker": "REC-32-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-32-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-32-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-32-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-32-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "33 Meter return.pdf",
+    "digest": "249ddc25555b48ddbfbd8f0739e4ed71e8f85285ee7766650588763fcae6e418",
+    "pages": [
+      {
+        "marker": "REC-33-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-33-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-33-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-33-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-33-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "34 Meter return.pdf",
+    "digest": "acd9ddafec369abc5e826c4fed48cff539642357bb12e0b6c34f14b9a9a15ec6",
+    "pages": [
+      {
+        "marker": "REC-34-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-34-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-34-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-34-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-34-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "35 Meter return.pdf",
+    "digest": "688a42ee7cb290232e9a612cb748d40a14d3e043ccaf80bf0805bc0b61240a1e",
+    "pages": [
+      {
+        "marker": "REC-35-01",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-35-02",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-35-03",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-35-04",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      },
+      {
+        "marker": "REC-35-05",
+        "variant": "standard",
+        "turn": 0,
+        "crop": [
+          0,
+          0,
+          595.2755905511812,
+          841.8897637795277
+        ]
+      }
+    ]
+  },
+  {
+    "filename": "36 Service receipt.jpg",
+    "digest": "b04402a6c3ca61f5d0584d645884d7cfda51b77e2d1673fae21815345d676dc2",
+    "pages": [
+      {
+        "variant": "jpg",
+        "marker": ""
+      }
+    ]
+  },
+  {
+    "filename": "37 Meter reading.png",
+    "digest": "b3fef8f9d40f0eba763cf2a465cf7bc529e9553fd4936de0c2d44ccb0c5f7c90",
+    "pages": [
+      {
+        "variant": "png",
+        "marker": ""
+      }
+    ]
+  }
+]
